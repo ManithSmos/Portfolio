@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manith | Information Systems &amp; IT Support Specialist</title>
+    <meta name="description" content="Portfolio of Manith — Information Systems, IT Support Specialist, and Full-Stack Developer.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Manith | Information Systems &amp; IT Support Specialist">
+    <meta property="og:description" content="Systems Analysis, 3NF Database Architecture, IT Infrastructure Support, and Full-Stack Web Applications.">
+    <meta property="og:image" content="og-preview.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Manith | Information Systems &amp; IT Support Specialist">
+    <meta name="twitter:description" content="Systems Analysis, 3NF Database Architecture, IT Infrastructure Support, and Full-Stack Web Applications.">
+    <meta name="twitter:image" content="og-preview.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="#" class="brand">
+                <span class="brand-badge">M</span>
+                <span>Manith<span class="brand-dot">.is</span></span>
+            </a>
+            <nav class="nav-links" id="desktopNav" aria-label="Primary Navigation">
+                <a href="#competencies">Competencies</a>
+                <a href="#architecture">Architecture</a>
+                <a href="#projects">Systems &amp; Projects</a>
+                <a href="#experience">Focus</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="https://github.com/ManithSmos" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="GitHub Profile" title="GitHub">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+                <button id="themeToggle" type="button" class="btn-icon" aria-label="Toggle Dark Mode" title="Toggle Theme">
+                    <svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg id="moonIcon" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                </button>
+                <button id="openResumeBtn" type="button" class="btn btn-primary btn-sm">Executive CV</button>
+                <button id="mobileMenuBtn" type="button" class="btn-icon mobile-only" aria-label="Open Navigation Menu" aria-expanded="false">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobileDrawer" class="mobile-drawer hidden">
+            <div class="container mobile-drawer-links">
+                <a href="#competencies">Competencies</a>
+                <a href="#architecture">System Architecture</a>
+                <a href="#projects">Systems &amp; Projects</a>
+                <a href="#experience">Focus</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        Available for IT Support &amp; Information Systems Roles
+                    </div>
+                    <h1>Bridging Business Operations with Reliable <span class="text-accent">Information Systems</span>.</h1>
+                    <p class="hero-lead">
+                        I am <strong>Manith</strong>, an Information Technology student specializing in system analysis, normalized relational database design, technical troubleshooting, and full-stack business applications.
+                    </p>
+                    <div class="quick-action-grid">
+                        <a href="#projects" class="btn btn-primary">View Systems</a>
+                        <button id="heroResumeBtn" type="button" class="btn btn-outline">Print / Save CV</button>
+                        <button id="heroCopyEmailBtn" type="button" class="btn btn-outline">Copy Email</button>
+                        <a href="https://github.com/ManithSmos" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub Profile</a>
+                    </div>
+                </div>
+                <div class="hero-card">
+                    <div class="card-header-bar">
+                        <span class="mono-label">SYSTEM_PROFILE // 2026</span>
+                        <span class="badge-verified">3NF &amp; ITIL Aligned</span>
+                    </div>
+                    <div class="profile-metrics">
+                        <div class="metric-item">
+                            <span class="metric-value" id="projectCountMetric">9+</span>
+                            <span class="metric-label">Enterprise &amp; Web Systems</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value">3NF</span>
+                            <span class="metric-label">SQL Server &amp; MySQL Design</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value">L1/L2</span>
+                            <span class="metric-label">Network &amp; OS Support</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value">5+</span>
+                            <span class="metric-label">Production Stacks</span>
+                        </div>
+                    </div>
+                    <div class="stack-tags">
+                        <span>SQL Server</span>
+                        <span>MySQL</span>
+                        <span>ASP.NET Core</span>
+                        <span>Laravel</span>
+                        <span>Flutter</span>
+                        <span>Cisco Packet Tracer</span>
+                        <span>Linux / Windows</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="competencies" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Core Capabilities</span>
+                    <h2>Technical &amp; Analytical Pillars</h2>
+                </div>
+                <div class="pillars-grid" id="pillarsGrid"></div>
+            </div>
+        </section>
+
+        <section id="architecture" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Interactive Blueprint</span>
+                    <h2>Information Systems &amp; Infrastructure Stack</h2>
+                    <p class="section-subtitle">Click any architectural layer below to inspect the standards, protocols, and tooling I apply across projects.</p>
+                </div>
+                <div class="arch-layout">
+                    <div class="arch-layers" id="archLayers">
+                        <button type="button" class="arch-node active" data-layer="presentation">
+                            <span class="arch-step">LAYER 01</span>
+                            <strong>Client &amp; Presentation Layer</strong>
+                            <span>Web Storefronts, Flutter Mobile, Admin Dashboards</span>
+                        </button>
+                        <div class="arch-connector">&darr; REST APIs / HTTPS / RBAC Auth &darr;</div>
+                        <button type="button" class="arch-node" data-layer="application">
+                            <span class="arch-step">LAYER 02</span>
+                            <strong>Business Logic &amp; Application Layer</strong>
+                            <span>ASP.NET Core MVC, PHP Laravel, Java Spring Boot</span>
+                        </button>
+                        <div class="arch-connector">&darr; Entity Framework / Eloquent ORM / Parameterized SQL &darr;</div>
+                        <button type="button" class="arch-node" data-layer="database">
+                            <span class="arch-step">LAYER 03</span>
+                            <strong>3NF Relational Data Layer</strong>
+                            <span>Microsoft SQL Server (SSMS), MySQL, Audit Ledgers</span>
+                        </button>
+                        <div class="arch-connector">&darr; VLAN Segmentation / Linux &amp; Windows Servers &darr;</div>
+                        <button type="button" class="arch-node" data-layer="infrastructure">
+                            <span class="arch-step">LAYER 04</span>
+                            <strong>Network &amp; IT Support Infrastructure</strong>
+                            <span>Cisco Packet Tracer, TCP/IP, Endpoint Diagnostics</span>
+                        </button>
+                    </div>
+                    <div class="arch-detail-card" id="archDetailCard"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section section-alt">
+            <div class="container">
+                <div class="section-head-row">
+                    <div>
+                        <span class="eyebrow">Selected Work</span>
+                        <h2>Systems &amp; Software Architecture</h2>
+                    </div>
+                    <div class="projects-controls">
+                        <div class="search-box">
+                            <input type="search" id="projectSearch" placeholder="Search SQL, Laravel, C#, Flutter, UML..." aria-label="Search projects by technology or keyword">
+                        </div>
+                        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+                            <button type="button" class="filter-btn active" data-filter="all">All</button>
+                            <button type="button" class="filter-btn" data-filter="is">Information Systems</button>
+                            <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack</button>
+                            <button type="button" class="filter-btn" data-filter="mobile">Mobile &amp; API</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="projects-grid" id="projectsGrid"></div>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Academic &amp; Technical Track</span>
+                    <h2>Information Technology &amp; Systems Focus</h2>
+                </div>
+                <div class="timeline" id="timelineContainer"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-alt">
+            <div class="container contact-grid">
+                <div>
+                    <span class="eyebrow">Get In Touch</span>
+                    <h2>Available for IT Support &amp; Systems Roles</h2>
+                    <p class="contact-desc">Reach out directly for IT Support positions, Information Systems internships, or database and web application projects.</p>
+                    <div class="contact-cards">
+                        <div class="contact-box">
+                            <span class="contact-label">Direct Email</span>
+                            <div class="contact-value-row">
+                                <a href="mailto:Manithl770@gmail.com" class="contact-link">Manithl770@gmail.com</a>
+                                <button id="copyEmailBtn" type="button" class="btn btn-outline btn-xs">Copy</button>
+                            </div>
+                        </div>
+                        <div class="contact-box">
+                            <span class="contact-label">GitHub Repositories</span>
+                            <div class="contact-value-row">
+                                <a href="https://github.com/ManithSmos" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/ManithSmos</a>
+                                <a href="https://github.com/ManithSmos" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-xs">Open</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="senderName">Your Name</label>
+                        <input type="text" id="senderName" required placeholder="e.g., Hiring Manager">
+                    </div>
+                    <div class="form-group">
+                        <label for="senderEmail">Email Address</label>
+                        <input type="email" id="senderEmail" required placeholder="name@company.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="senderMessage">Message</label>
+                        <textarea id="senderMessage" rows="4" required placeholder="Tell me about the role or system requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Inquiry via Email Client</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Manith. Information Systems &amp; IT Support Portfolio.</p>
+            <div class="footer-links">
+                <a href="https://github.com/ManithSmos" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="mailto:Manithl770@gmail.com">Manithl770@gmail.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="projectModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-backdrop" id="closeProjectBackdrop"></div>
+        <div class="modal-dialog">
+            <div class="modal-head">
+                <div>
+                    <span id="modalCategory" class="eyebrow">System Architecture</span>
+                    <h3 id="modalTitle">Project Title</h3>
+                </div>
+                <button id="closeProjectModal" type="button" class="btn-icon" aria-label="Close Modal">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-foot">
+                <a id="modalRepoLink" href="https://github.com/ManithSmos" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Source on GitHub</a>
+                <button id="closeProjectFooterBtn" type="button" class="btn btn-outline btn-sm">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="resumeModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="cvTitle">
+        <div class="modal-backdrop" id="closeResumeBackdrop"></div>
+        <div class="modal-dialog modal-lg">
+            <div class="modal-head no-print">
+                <h3 id="cvTitle">Executive Curriculum Vitae</h3>
+                <div class="modal-head-actions">
+                    <button id="printCvBtn" type="button" class="btn btn-primary btn-sm">Print / Save PDF</button>
+                    <button id="closeResumeModal" type="button" class="btn-icon" aria-label="Close CV">&times;</button>
+                </div>
+            </div>
+            <div class="modal-body cv-sheet">
+                <div class="cv-header">
+                    <div>
+                        <h1>MANITH</h1>
+                        <p class="cv-role">Information Systems &amp; IT Support Specialist</p>
+                    </div>
+                    <div class="cv-meta">
+                        <p>Email: Manithl770@gmail.com</p>
+                        <p>GitHub: github.com/ManithSmos</p>
+                        <p>Location: Phnom Penh, Cambodia</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="cv-section">
+                    <h4>Professional Summary</h4>
+                    <p>Information Technology student with hands-on experience in systems analysis, 3NF relational database design, L1/L2 technical support fundamentals, and full-stack web &amp; mobile application development using ASP.NET Core, Laravel, Flutter, C#, and SQL Server.</p>
+                </div>
+                <div class="cv-section">
+                    <h4>Technical Skills</h4>
+                    <ul class="cv-skills-grid">
+                        <li><strong>Systems &amp; Databases:</strong> SQL Server (SSMS), MySQL, 3NF Normalization, UML, DFD, ERD</li>
+                        <li><strong>IT Support &amp; Networking:</strong> Windows/Linux Admin, Cisco Packet Tracer, TCP/IP, Troubleshooting</li>
+                        <li><strong>Development:</strong> C#, ASP.NET Core MVC, PHP, Laravel, Java Spring Boot, Dart/Flutter, JavaScript</li>
+                        <li><strong>Tools:</strong> Visual Studio, VS Code, Git/GitHub, Vercel, Postman, XAMPP, Entity Framework Core</li>
+                    </ul>
+                </div>
+                <div class="cv-section" id="cvProjectsSection"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast hidden" role="status">Copied to clipboard</div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
